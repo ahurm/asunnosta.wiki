@@ -21,7 +21,7 @@ Lisäksi käytettiin
 * [Font Awesome](https://fontawesome.com/) ikoneita esittämään makuu- ja pesuhuonetta myynti-ilmoituksissa.
 <br />
 
-### Toteutus - MVC - Model/Tietokannan taulukot
+### Toteutus - MVC - Model
 
 Sovelluksessa käytetään kahta mallia, User ja Listing. Niiden välillä on "One to Many" suhde eli käyttäjällä voi olla useampi myynti-ilmoitus, mutta myynti-ilmoituksella vain yksi tekijä. Alla on havainnollistava kuva.
 
