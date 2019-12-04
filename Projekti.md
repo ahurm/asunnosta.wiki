@@ -19,5 +19,8 @@ Lisäksi käytettiin
 * [Leaflet JS-kirjasto](https://leafletjs.com/index.html) Näytetään kartalla asunnon sijainti koordinaattien avulla.
 <br />
 <br />
-### Toteutus - MVC
-**Model**
+joo-o
+
+### Toteutus - Yleinen
+
+
