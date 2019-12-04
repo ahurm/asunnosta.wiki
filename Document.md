@@ -37,7 +37,7 @@ Sovelluksessa käytetään master templatea, johon tuodaan useita eri näkymiä.
 
 ### Toteutus - Laravel - Controller
 
-Ohjaimia sovelluksessa on neljä, joista pääroolissa ListingsController. Se hoitaa myynti-ilmoituksien näyttämisen, poistamisen, tallentamisen ym. PagesController hoitaa home ja about-sivut. SearchControllerin hommana on suodattaa ja järjestää hakutulokset. Katso alla oleva kuva.
+Ohjaimia sovelluksessa on neljä, joista pääroolissa ListingsController. Se hoitaa myynti-ilmoituksien näyttämisen, poistamisen, tallentamisen ym. PagesController hoitaa home ja about-sivut. SearchControllerin hommana on suodattaa ja järjestää hakutulokset. Lisäksi kirjautumiselle ja rekisteröimiselle on omat ohjaimensa, mutta niitä ei kaaviossa esitetä. Ne on tehty make:auth komennolla.  Katso alla oleva kuva.
 
 ![controllers.png](https://github.com/ahurm/asunnosta/blob/master/controllers.png)
 
