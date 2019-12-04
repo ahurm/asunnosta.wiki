@@ -18,6 +18,7 @@ Lisäksi käytettiin
 * [CKEditor 5](https://ckeditor.com/ckeditor-5/) WYSIWYG-tekstieditori myynti-ilmoituksien kuvauksien kirjoittamiseen
 * [OpenCage Geocoder API](https://opencagedata.com/) Myynti-ilmoitukseen syötetystä osoitteesta haetaan koordinaatit
 * [Leaflet JS-kirjasto](https://leafletjs.com/index.html) Näytetään kartalla asunnon sijainti koordinaattien avulla.
+* [Font Awesome](https://fontawesome.com/) ikoneita esittämään makuu- ja pesuhuonetta myynti-ilmoituksissa.
 <br />
 
 ### Toteutus - MVC - Model
