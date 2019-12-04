@@ -17,8 +17,13 @@ Olen tyytyväinen lopputulokseen. Sivusto on toimiva ja käyttöliittymältään
 ### Kehityskohteita
 
 * Responsiivisuus <br />
+
 Responsiivisuutta voisi parantaa. Sivusto on osittain responsiivinen, mutta ei täydellisesti. Tähän ei kuitenkaan tässä harjoitustyössä käytetty enempää aikaa.
+
 * Pudotusvalikot <br />
+
 Nämä olisi voinut tehdä itse, jotta toiminta olisi ollut oman tarkoitukseen toimivampi. Nyt edellisen haun parametreja ei voi jättää valikkoihin ja hakuparametrit on siksi syötettävä aina uudelleen.
+
 * Reset Password -toiminto <br />
+
 Ikävä kyllä aika loppui harjoitustyön tekemiseen kesken, ja tämä toiminto jäi kokonaan tekemättä. En usko, että tämä olisi vaikea lisätä työhön.
