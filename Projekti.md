@@ -28,6 +28,10 @@ Sovelluksessa käytetään kahta mallia, User ja Listing. Niiden välillä on "O
 
 ### Toteutus - MVC - View
 
-Sovelluksessa käytetään master templatea, johon tuodaan useita eri näkymiä. Vaihtuvissa näkymissä on kirjautumiseen, rekisteröitymiseen ja myynti-ilmoitusten selailuun liittyvät näkymät. Alla oleva kuva havainnollista tätä kokonaisuutta.
+Sovelluksessa käytetään master templatea, johon tuodaan useita eri näkymiä. Vaihtuvissa näkymissä on kirjautumiseen, rekisteröitymiseen ja myynti-ilmoitusten selailuun ja tekemiseen liittyvät näkymät. Alla oleva kuva havainnollista tätä kokonaisuutta.
 
 ![views.png](https://github.com/ahurm/asunnosta/blob/master/views.png)
+
+### Toteutus - MVC - Controller
+
+
