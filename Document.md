@@ -49,4 +49,5 @@ Alla olevassa kuvassa on esitelty sovelluksen reittilista
 
 ### Toteutus - Käyttöliittymä
 
-Sovelluksessa on yritetty maksimoida käyttöliittymän manipulointi PHP:lla kurssin keskittyessä PHP toteutuksiin. JavaScriptiä ja jQueryä on käytetty vain vähän käyttöliittymässä, pääasiassa API:en käyttöönotossa ja kartan luomisessa JS-kirjaston avulla.
+Sovelluksessa on yritetty maksimoida käyttöliittymän manipulointi PHP:lla kurssin keskittyessä PHP toteutuksiin. JavaScriptiä ja jQueryä on käytetty vain vähän käyttöliittymässä, pääasiassa API:en käyttöönotossa ja kartan luomisessa JS-kirjaston avulla.<br /><br />
+[Edellinen](https://github.com/ahurm/asunnosta/wiki)[Seuraava](https://github.com/ahurm/asunnosta/wiki/UML)
