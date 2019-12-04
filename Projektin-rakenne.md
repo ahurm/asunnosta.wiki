@@ -1,2 +1,13 @@
+### Sovelluksen toiminta
 Sovelluksessa käyttäjä voi selata asuntomyynti-ilmoituksia. Ilmoituksia voidaan suodattaa asuntotyypin, huonemäärän, hinnan ja asuinpinta-alan mukaan. Lisäksi ilmoituksia voidaan järjestää päivämäärän, hinnan ja asuinpinta-alan mukaan. Ilmoitusta klikkaamalla käyttäjä pääsee lukemaan ilmoituksen kokonaan. Evästeisiin tallennetaan käyttäjän kolmen viimeisimmän selatun ilmoituksen id:t. Evästeisiin talennettuja id:itä hyödyntämällä, voidaan etusivulla näyttää nämä kyseiset myynti-ilmoitukset käyttäjälle "Viimeksi katottu"-osiossa. Rekisteröitymällä sivulle, käyttäjä voi luoda omia myynti-ilmoituksia ja myöhemmin sekä muokata että poistaa niitä.<br />
 <br />
+### Toteutus
+Työ toteutettiin paikalliselle Apache web-palvelimelle ja MySQL-tietokantapalvelimelle. Palvelimet pystytettiin XAMPP-ohjelmiston avulla. Toteutus on myös Heroku-pilvipalvelussa käyttäen Apache2 ja PostgreSQL, mutta kuvien latausta ei keretty korjaamaan. Pääaiheita työssä oli <br /><br />
+* Laravel
+* PHP
+* JavaScript
+* HTML
+* CSS
+* jQuery
+* MySQL
+* Bootstrap
