@@ -12,6 +12,7 @@ Työ toteutettiin paikalliselle Apache web-palvelimelle ja MySQL-tietokantapalve
 * jQuery
 * MySQL
 * Bootstrap
+* Laravel Collective
 
 Lisäksi käytettiin
 
