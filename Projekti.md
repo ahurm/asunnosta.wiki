@@ -19,8 +19,10 @@ Lisäksi käytettiin
 * [Leaflet JS-kirjasto](https://leafletjs.com/index.html) Näytetään kartalla asunnon sijainti koordinaattien avulla.
 <br />
 <br />
-joo-o
 
-### Toteutus - Yleinen
+### Toteutus - MVC - Model
+
+Sovelluksessa käytetään kahta mallia, User ja Listing. Niiden välillä on "One to Many" suhde eli käyttäjällä voi olla useampi myynti-ilmoitus, mutta myynti-ilmoituksella vain yksi tekijä. Alla on havainnollistava kuva.
+
 
 
