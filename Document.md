@@ -18,31 +18,35 @@ Lisäksi käytettiin
 * [CKEditor 5](https://ckeditor.com/ckeditor-5/) WYSIWYG-tekstieditori myynti-ilmoituksien kuvauksien kirjoittamiseen
 * [OpenCage Geocoder API](https://opencagedata.com/) Myynti-ilmoitukseen syötetystä osoitteesta haetaan koordinaatit
 * [Leaflet JS-kirjasto](https://leafletjs.com/index.html) Näytetään kartalla asunnon sijainti koordinaattien avulla.
+* [bootstrap-multiselect](http://davidstutz.de/bootstrap-multiselect/) Monivalinta pudotusvalikot hakunäkymässä.
 * [Font Awesome](https://fontawesome.com/) ikoneita esittämään makuu- ja pesuhuonetta myynti-ilmoituksissa.
 <br />
 
-### Toteutus - MVC - Model
+### Toteutus - Laravel - Model
 
 Sovelluksessa käytetään kahta mallia, User ja Listing. Niiden välillä on "One to Many" suhde eli käyttäjällä voi olla useampi myynti-ilmoitus, mutta myynti-ilmoituksella vain yksi tekijä. Alla on havainnollistava kuva.
 
 ![models.png](https://github.com/ahurm/asunnosta/blob/master/models.png)
 <br />
 
-### Toteutus - MVC - View
+### Toteutus - Laravel - View
 
 Sovelluksessa käytetään master templatea, johon tuodaan useita eri näkymiä. Vaihtuvissa näkymissä on kirjautumiseen, rekisteröitymiseen ja myynti-ilmoitusten selailuun ja tekemiseen liittyvät näkymät. Alla oleva kuva havainnollista tätä kokonaisuutta.
 
 ![views.png](https://github.com/ahurm/asunnosta/blob/master/views.png)
 
-### Toteutus - MVC - Controller
+### Toteutus - Laravel - Controller
 
 Ohjaimia sovelluksessa on neljä, joista pääroolissa ListingsController. Se hoitaa myynti-ilmoituksien näyttämisen, poistamisen, tallentamisen ym. PagesController hoitaa home ja about-sivut. SearchControllerin hommana on suodattaa ja järjestää hakutulokset. Katso alla oleva kuva.
 
 ![controllers.png](https://github.com/ahurm/asunnosta/blob/master/controllers.png)
 
-### Toteutus - Route
+### Toteutus - Laravel - Route
 
 Alla olevassa kuvassa on esitelty sovelluksen reittilista
 
 ![routelist.png](https://github.com/ahurm/asunnosta/blob/master/routelist.png)
 
+### Toteutus - Käyttöliittymä
+
+Sovelluksessa on yritetty maksimoida käyttöliittymän manipulointi PHP:lla kurssin keskittyessä PHP toteutuksiin. JavaScriptiä ja jQueryä on käytetty vain vähän käyttöliittymässä, pääasiassa API:en käyttöönotossa ja kartan luomisessa JS-kirjaston avulla.
