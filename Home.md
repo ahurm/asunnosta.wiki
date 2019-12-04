@@ -7,3 +7,4 @@ Kokeiltavissa [Heroku-pilvipalvelussa](https://asunnosta.herokuapp.com/) ilman k
 Lähdekoodi [GitHub-repositoriossa](https://github.com/ahurm/asunnosta)<br />
 Ladattavissa myös [zip-tiedostona](linkki)<br />
 
+[Seuraava ->](https://github.com/ahurm/asunnosta/wiki/Document)
