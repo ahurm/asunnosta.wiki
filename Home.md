@@ -3,7 +3,6 @@
 Matias Ruha N4970<br />
 TTMS0900 Web-palvelinohjelmointi<br />
 
-Kokeiltavissa [Heroku-pilvipalvelussa](https://asunnosta.herokuapp.com/) ilman kuvien latausta
-Lähdekoodi [GitHub-repositoriossa](https://github.com/ahurm/asunnosta)
-Ladattaviss
-a myös [zip-tiedostona](linkki)
+Kokeiltavissa [Heroku-pilvipalvelussa](https://asunnosta.herokuapp.com/) ilman kuvien lataamista<br />
+Lähdekoodi [GitHub-repositoriossa](https://github.com/ahurm/asunnosta)<br />
+Ladattavissa myös [zip-tiedostona](linkki)<br />
