@@ -27,4 +27,4 @@ Nämä olisi voinut tehdä itse, jotta toiminta olisi ollut oman tarkoitukseen t
 * Reset Password -toiminto <br />
 
 Ikävä kyllä aika loppui harjoitustyön tekemiseen kesken, ja tämä toiminto jäi kokonaan tekemättä. En usko, että tämä olisi vaikea lisätä työhön. <br /><br />
-[<-Edellinen](https://github.com/ahurm/asunnosta/wiki/UML)     [Alkuun](https://github.com/ahurm/asunnosta/wiki)
+[<-Edellinen](https://github.com/ahurm/asunnosta/wiki/UML)     |     [Alkuun](https://github.com/ahurm/asunnosta/wiki)
