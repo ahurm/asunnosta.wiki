@@ -1,7 +1,7 @@
 ### Sovelluksen toiminta
 Sovelluksessa käyttäjä voi selata asuntomyynti-ilmoituksia. Ilmoituksia voidaan suodattaa asuntotyypin, huonemäärän, hinnan ja asuinpinta-alan mukaan. Lisäksi ilmoituksia voidaan järjestää päivämäärän, hinnan ja asuinpinta-alan mukaan. Ilmoitusta klikkaamalla käyttäjä pääsee lukemaan ilmoituksen kokonaan. Evästeisiin tallennetaan käyttäjän kolmen viimeisimmän selatun ilmoituksen id:t. Evästeisiin talennettuja id:itä hyödyntämällä, voidaan etusivulla näyttää nämä kyseiset myynti-ilmoitukset käyttäjälle "Viimeksi katottu"-osiossa. Rekisteröitymällä sivulle, käyttäjä voi luoda omia myynti-ilmoituksia ja myöhemmin sekä muokata että poistaa niitä.<br />
 <br />
-### Toteutus
+### Toteutus - Yleinen
 Työ toteutettiin paikalliselle Apache web-palvelimelle ja MySQL-tietokantapalvelimelle. Palvelimet pystytettiin XAMPP-ohjelmiston avulla. Toteutus on myös Heroku-pilvipalvelussa käyttäen Apache2 ja PostgreSQL, mutta kuvien latausta ei keretty korjaamaan. Sovellus on toteutettu Laravel-sovelluskehyksellä. Pääaiheita työssä oli:<br />
 * Laravel
 * PHP
@@ -11,3 +11,13 @@ Työ toteutettiin paikalliselle Apache web-palvelimelle ja MySQL-tietokantapalve
 * jQuery
 * MySQL
 * Bootstrap
+
+Lisäksi käytettiin
+
+* [CKEditor 5](https://ckeditor.com/ckeditor-5/) WYSIWYG-tekstieditori myynti-ilmoituksien kuvauksien kirjoittamiseen
+* [OpenCage Geocoder API](https://opencagedata.com/) Myynti-ilmoitukseen syötetystä osoitteesta haetaan koordinaatit
+* [Leaflet JS-kirjasto](https://leafletjs.com/index.html) Näytetään kartalla asunnon sijainti koordinaattien avulla.
+<br />
+<br />
+### Toteutus - MVC
+**Model**
