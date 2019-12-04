@@ -18,11 +18,16 @@ Lisäksi käytettiin
 * [OpenCage Geocoder API](https://opencagedata.com/) Myynti-ilmoitukseen syötetystä osoitteesta haetaan koordinaatit
 * [Leaflet JS-kirjasto](https://leafletjs.com/index.html) Näytetään kartalla asunnon sijainti koordinaattien avulla.
 <br />
-<br />
 
 ### Toteutus - MVC - Model
 
 Sovelluksessa käytetään kahta mallia, User ja Listing. Niiden välillä on "One to Many" suhde eli käyttäjällä voi olla useampi myynti-ilmoitus, mutta myynti-ilmoituksella vain yksi tekijä. Alla on havainnollistava kuva.
 
+![models.png](https://github.com/ahurm/asunnosta/blob/master/models.png)
+<br />
 
+### Toteutus - MVC - View
 
+Sovelluksessa käytetään master templatea, johon tuodaan useita eri näkymiä. Vaihtuvissa näkymissä on kirjautumiseen, rekisteröitymiseen ja myynti-ilmoitusten selailuun liittyvät näkymät. Alla oleva kuva havainnollista tätä kokonaisuutta.
+
+![views.png](https://github.com/ahurm/asunnosta/blob/master/views.png)
