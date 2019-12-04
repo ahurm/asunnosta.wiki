@@ -45,7 +45,7 @@ Ohjaimia sovelluksessa on neljä, joista pääroolissa ListingsController. Se ho
 
 Alla olevassa kuvassa on esitelty sovelluksen reittilista
 
-![routelist.png](https://github.com/ahurm/asunnosta/blob/master/routelist.png)
+[![routelist.png](https://raw.githubusercontent.com/ahurm/asunnosta/master/routelist.png)](https://raw.githubusercontent.com/ahurm/asunnosta/master/routelist.png)
 
 ### Toteutus - Käyttöliittymä
 
